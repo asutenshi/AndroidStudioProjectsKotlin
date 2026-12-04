@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="crypto_currency">Криптовалюта</string>
+    <string name="fiat_currency">Фиатная валюта</string>
+    <string name="refresh_quote">Обновить котировку</string>
+    <string name="refresh_interval">Интервал, сек.</string>
+    <string name="invalid_refresh_interval">Введите целое число секунд больше нуля.</string>
+    <string name="start_auto_refresh">Запустить таймер</string>
+    <string name="stop_auto_refresh">Остановить таймер</string>
+    <string name="no_quote">Котировка ещё не загружена</string>
+    <string name="loading_quote">Загрузка котировки…</string>
+    <string name="missing_api_key">Добавьте COINCAP_API_KEY в secrets.properties и пересоберите приложение.</string>
+    <string name="api_access_denied">CoinCap отклонил запрос. Проверьте ключ и доступ к API.</string>
+    <string name="api_limit">Превышен лимит запросов CoinCap.</string>
+    <string name="quote_error">Не удалось загрузить котировку. Повторите попытку.</string>
+    <string name="history">История котировок</string>
+    <string name="empty_history">История пока пуста</string>
+    <string name="quote_value">1 %1$s = %2$s %3$s</string>
+    <string name="history_entry">%1$s\n%2$s</string>
+</resources>
